@@ -56,6 +56,8 @@ Por exemplo:
 sintetizador.filterEnvelope(.7, 1, 1, 1, 1);
 sintetizador.cutoff(.5);
 sintetizador.toque([agudo,forte,0,1]);
+ostinato({oQue:agudo, quãoForte: forte, quãoLongo: 1, emAlgo: sintetizador}, {repete: 10}).play();
+
 ```
 
 ## Deslocamento de frequência

@@ -83,7 +83,7 @@ For example:
 ```javascript
 synth.filterEnvelope(.7, 1, 1, 1, 1);
 synth.cutoff(.5);
-synth.play([hiPitch,loud,0,1]);
+ostinato({what:hiPitch, howLoud: loud, howLong: 1, onSomething: synth}, 10).play();
 ```
 
 ## Frequency shift
