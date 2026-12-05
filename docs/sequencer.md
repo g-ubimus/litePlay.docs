@@ -11,7 +11,7 @@ Before starting a sequencer, we need to set a BPM running:
 setBpm(120);
 ```
 
-Now we can define grids to set different subdivisions. The logic is as follows:
+Now we can define different subdivisions. The logic is as follows:
 
 ```
 1: Each item is a quarter note (1 beat).
@@ -21,18 +21,10 @@ Now we can define grids to set different subdivisions. The logic is as follows:
 etc.
 ```
 
-Considering this, let's define some different subdivisions:
-
-```JavaScript
-const grid4 = 1;     // Quarter notes
-const grid8 = 0.5;   // 8th notes
-const grid16 = 0.25; // 16th notes
-```
-
 ## Patterns
 
 At the core of the sequencer, we have patterns that will be repeated at the
-defined grid subdivision.
+defined subdivision.
 
 Given that, let's create them:
 
@@ -57,7 +49,7 @@ let chordPat = [
 
 ### Local subdivisions
 The special `sub()` method allows us to have subdivisions in a pattern without
-having to rewrite it in for new grid. For example:
+having to rewrite it in for new subdivision. For example:
 
 ```javascript
 let backbeatPat = [kick, snare, kick, sub(snare, snare)];
@@ -81,7 +73,7 @@ the same BPM setting.
 The parameters for a new sequencer track is as follows:
 
 ```javascript
-sequencer.add(instrument, pattern, amplitude, grid);
+sequencer.add(instrument, pattern, amplitude, subdivision);
 ```
 
 `add()` returns a numeric track id, which can be used later with
@@ -94,10 +86,10 @@ event, as in `[C4, 1, 0, 1, piano]`; a sample object also works.
 Thus, we can go on and add our instruments:
 
 ```javascript
-let backbeatTrack = sequencer.add(drums, backbeatPat, 0.8, grid16);
-let hatTrack = sequencer.add(drums, hatPat, 0.3, grid16);
-let bassTrack = sequencer.add(synthBass1, bassPat, 0.6, grid8);
-let padTrack = sequencer.add(pad1, chordPat, 0.4, grid4);
+let backbeatTrack = sequencer.add(drums, backbeatPat, 0.8, sub4);
+let hatTrack = sequencer.add(drums, hatPat, 0.3, sub16);
+let bassTrack = sequencer.add(synthBass1, bassPat, 0.6, sub8);
+let padTrack = sequencer.add(pad1, chordPat, 0.4, sub4);
 ```
 
 We can wrap everything into a function:
@@ -108,9 +100,9 @@ function synthWave() {
   sequencer.clear();
   setBpm(120);
 
-  const grid4 = 1;     
-  const grid8 = 0.5;   
-  const grid16 = 0.25; 
+  const sub4 = 1;     
+  const sub8 = 0.5;   
+  const sub16 = 0.25; 
 
   let backbeatPat = [kick, snare, kick, snare];
   let bassPat = [[C2, 1, 0, 0.2], [C2, 1, 0, 0.2], [C3, 1, 0, 0.2], O, [Eb2, 1, 0, 0.2], O, [G2, 1, 0, 0.2], O];
@@ -121,10 +113,10 @@ function synthWave() {
         [[Ab3, 1, 0, 4], [C4, 1, 0, 4], [Eb4, 1, 0, 4], [G4, 1, 0, 4]], // Abmaj7
         O, O, O,
     ];
-  let backbeatTrack = sequencer.add(drums, backbeatPat, 0.8, grid4);
-  let hatTrack = sequencer.add(drums, hatPat, 0.3, grid16);
-  let bassTrack = sequencer.add(synthBass1, bassPat, 0.6, grid8);
-  let padTrack = sequencer.add(pad1, chordPat, 0.4, grid4);
+  let backbeatTrack = sequencer.add(drums, backbeatPat, 0.8, sub4);
+  let hatTrack = sequencer.add(drums, hatPat, 0.3, sub16);
+  let bassTrack = sequencer.add(synthBass1, bassPat, 0.6, sub8);
+  let padTrack = sequencer.add(pad1, chordPat, 0.4, sub4);
 
   sequencer.play();
 }

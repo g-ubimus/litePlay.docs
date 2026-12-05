@@ -11,7 +11,7 @@ Antes de iniciar um sequenciador, precisamos definir um BPM para rodar:
 setBpm(120);
 ```
 
-Agora podemos definir grades (grids) para estabelecer diferentes subdivisões. A lógica é a seguinte:
+Agora podemos estabelecer diferentes subdivisões. A lógica é a seguinte:
 
 ```text
 1: Cada item é uma semínima (1 tempo).
@@ -24,9 +24,9 @@ etc.
 Considerando isso, vamos definir algumas subdivisões diferentes:
 
 ```javascript
-const grid4 = 1;     // Semínimas
-const grid8 = 0.5;   // Colcheias
-const grid16 = 0.25; // Semicolcheias
+const sub4 = 1;     // Semínimas
+const sub8 = 0.5;   // Colcheias
+const sub16 = 0.25; // Semicolcheias
 ```
 
 ## Padrões
@@ -81,7 +81,7 @@ a mesma configuração de BPM.
 Os parâmetros para uma nova faixa do sequenciador são os seguintes:
 
 ```javascript
-sequencer.add(instrumento, padrao, amplitude, grade);
+sequencer.add(instrumento, padrao, amplitude, subdivisão);
 ```
 
 `add()` retorna um id numérico da faixa, que pode ser usado depois com
@@ -94,10 +94,10 @@ faixa, como em `[C4, 1, 0, 1, piano]`; um objeto de sample também funciona.
 Assim, podemos continuar e adicionar nossos instrumentos:
 
 ```javascript
-let backbeatTrack = sequencer.add(bateria, backbeatPat, 0.8, grid16);
-let hatTrack = sequencer.add(bateria, hatPat, 0.3, grid16);
-let bassTrack = sequencer.add(baixoSintetizado1, bassPat, 0.6, grid8);
-let padTrack = sequencer.add(pad1, chordPat, 0.4, grid4);
+let backbeatTrack = sequencer.add(bateria, backbeatPat, 0.8, sub16);
+let hatTrack = sequencer.add(bateria, hatPat, 0.3, sub16);
+let bassTrack = sequencer.add(baixoSintetizado1, bassPat, 0.6, sub8);
+let padTrack = sequencer.add(pad1, chordPat, 0.4, sub4);
 ```
 
 Podemos colocar tudo dentro de uma função:
@@ -108,9 +108,9 @@ function synthWave() {
   sequencer.clear();
   setBpm(120);
 
-  const grid4 = 1;     
-  const grid8 = 0.5;   
-  const grid16 = 0.25; 
+  const sub4 = 1;     
+  const sub8 = 0.5;   
+  const sub16 = 0.25; 
 
   let backbeatPat = [kick, snare, kick, snare];
   let bassPat = [[C3, 1, 0, 0.2], [C3, 1, 0, 0.2], [C4, 1, 0, 0.2], O, [Eb3, 1, 0, 0.2], O, [G3, 1, 0, 0.2], O];
@@ -121,10 +121,10 @@ function synthWave() {
         [[Ab3, 1, 0, 3.75], [C4, 1, 0, 3.75], [Eb4, 1, 0, 3.75], [G4, 1, 0, 3.75]], // Abmaj7
         O, O, O,
     ];
-  let backbeatTrack = sequencer.add(bateria, backbeatPat, 0.8, grid4);
-  let hatTrack = sequencer.add(bateria, hatPat, 0.3, grid16);
-  let bassTrack = sequencer.add(baixoSintetizado1, bassPat, 0.6, grid8);
-  let padTrack = sequencer.add(pad1, chordPat, 0.4, grid4);
+  let backbeatTrack = sequencer.add(bateria, backbeatPat, 0.8, sub4);
+  let hatTrack = sequencer.add(bateria, hatPat, 0.3, sub16);
+  let bassTrack = sequencer.add(baixoSintetizado1, bassPat, 0.6, sub8);
+  let padTrack = sequencer.add(pad1, chordPat, 0.4, sub4);
 
   sequencer.play();
 }
