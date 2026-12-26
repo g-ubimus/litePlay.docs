@@ -9,7 +9,6 @@ site_dir = "site"
 extra_css = ["stylesheets/extra.css"]
 nav = [
   {"Getting started" = "index.md"},
-  {"Web IDE" = "ide.md"},
   {"play()" = "play.md"},
   {"eventList" = "eventList.md"},
   {"Generators" = "generators.md"},
@@ -20,6 +19,7 @@ nav = [
   {"Musical structures" = "structures.md"},
   {"Examples" = "examples.md"},
   {"Contributing" = "contributing.md"},
+  {"Playground" = "ide.md"},
   {"litePlay.js ide" = "https://g-ubimus.github.io/litePlay.js"}
 ]
 
