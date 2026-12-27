@@ -113,4 +113,4 @@ let e = eventList.create(
 );
 ```
 
-
+What if we don't want to specify something in the list? Try [generators](./generators.md)
