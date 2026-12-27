@@ -1,14 +1,13 @@
 # `toque()`
 
-No núcleo do litePlay.js temos o `play()`. Ele pode ser simplesmente executado
-como
+No núcleo do litePlay.js temos o `play()`. Na interface em português, ele pode
+ser executado como
 
 ```javascript
 toque();
 ```
 
-para tocar um som, e `pare()` para pará-lo. Estas linhas de código podem ser
-digitadas diretamente em um console REPL interativo ou adicionadas ao script.
+para tocar um som, e `pare()` para pará-lo.
 
 Podemos fazer alterações neste som definindo o instrumento padrão que o reproduz,
 
@@ -16,8 +15,7 @@ Podemos fazer alterações neste som definindo o instrumento padrão que o repro
 instrumento(órgão);
 ```
 
-o padrão foi definido como piano no início, mas agora mudamos para organ. Uma
-introdução aos instrumentos é dada no final do tutorial.
+o som padrão (de piano), foi alterado para órgão. Veja mais sobre instrumentos [aqui](./instruments.md).
 
 ## Outras formas de `toque()`
 
