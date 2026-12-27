@@ -19,7 +19,7 @@ There are several ways to use litePlay.js. We recommend you to try our web IDE f
 playground where you can write code and and save it to your computer, along
 with audio and MIDI recordings of your creation. You can also upload your own
 audio files and try code snippets to see how things work. See [Lite
-Playground](./ide.md) for more info on it.
+Playground](./playground.md) for more info on it.
 
 If you're choosing this, go ahead and [play()](./play.md)!
 

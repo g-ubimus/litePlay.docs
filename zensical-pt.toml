@@ -9,7 +9,6 @@ site_dir = "site/pt" # Força o build a gerar a saída dentro da subpasta pt
 extra_css = ["stylesheets/extra.css"]
 nav = [
   {"Início" = "index.md"},
-  {"Editor online" = "editor.md"},
   {"toque()" = "play.md"},
   {"listaEventos" = "eventList.md"},
   {"Instrumentos" = "instruments.md"},
@@ -20,7 +19,8 @@ nav = [
   {"Estruturas musicais" = "structures.md"},
   {"Exemplos" = "examples.md"},
   {"Contribuindo" = "contributing.md"},
-  {"Editor litePlay.js" = "https://g-ubimus.github.io/litePlay.js"}
+  {"Usando o playground" = "playground.md"},
+  {"litePlay.js" = "https://g-ubimus.github.io/litePlay.js"}
 ]
 
 [project.theme]

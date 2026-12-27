@@ -55,7 +55,7 @@ a.loop(1,2)
 a.play()
 ```
 
-# Loading samples directly on code
+## Loading samples directly on code
 Create a simple with:
 
 ```javascript

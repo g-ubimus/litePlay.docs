@@ -1,15 +1,15 @@
-# litePlay.js Web IDE 
+# Lite Playground 
 
-The [litePlay.js web IDE](https://g-ubimus.github.io/litePlay.js/) is a
-small REPL-style environment for running litePlay code. It loads the library,
-provides autocompletion and a snippet palette, and can record the result as WAV
-and MIDI.
+[litePlay.js' online playground](https://g-ubimus.github.io/litePlay.js/) is a
+small environment for running litePlay code. It loads the library, provides
+autocompletion and a snippet palette, and can record the result as WAV and
+MIDI.
 
 ## Starting the engine
 
-The audio engine starts on the first click anywhere in the page. The Run button
-turns green and the console prints `litePlay is ready!` when it is available.
-If you try to play before that, nothing will be heard.
+The audio engine starts on the first click anywhere in the page. The **Run**
+button turns green and the console prints `litePlay is ready!`. If you try to
+play before that, nothing will be heard.
 
 After the engine is ready, all litePlay exports are available as globals, so
 you can write `play(C4)` instead of `lp.play(C4)`.

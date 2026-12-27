@@ -45,6 +45,8 @@ A maior parte do módulo está em `src/core/`:
 * `litePlay.csd`: as definições de instrumentos do Csound, acionadas pela
   fonte sonora General MIDI, e efeitos sonoros (reverb, envelopes, delay
   etc.).
+
+A parte do editor está acesível em `src/editor/`:
 * `editor.js`: a interface do editor online e os controles de gravação em
   WAV/MIDI.
 * `snippets.js`: os exemplos mostrados na paleta do editor.

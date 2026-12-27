@@ -1,9 +1,9 @@
-# Editor do litePlay.js
+# Lite Playground
 
-O [editor online do litePlay.js](https://g-ubimus.github.io/litePlay.js/) é um
-ambiente pequeno, no estilo REPL, para executar código litePlay. Ele carrega a
-biblioteca, oferece autocompletar e uma paleta de snippets, além de gravar o
-resultado em WAV e MIDI.
+O [lite playground](https://g-ubimus.github.io/litePlay.js/) é um ambiente
+pequeno, no estilo REPL, para executar código usando o litePlay. Ele carrega a
+biblioteca, oferece funções de autocomplete, uma paleta de trechos de exemplos,
+além de permitir gravar o resultado em WAV e MIDI.
 
 ## Iniciando o motor
 

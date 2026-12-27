@@ -11,17 +11,17 @@ casos de uso.
 Existem várias maneiras de usar o litePlay.js, escolha a que você deseja testar
 primeiro:
 
-* [Editor online do litePlay.js](#editor-online-do-liteplay)
+* [Lite Playground](#lite-playground)
 * [Outros ambientes online](#outros-ambientes-online)
 * [Carregue-o em seu site](#carregue-o-em-seu-site)
 
-### Editor online do litePlay
-[Editor online do litePlay](https://g-ubimus.github.io/litePlay.js/): um editor
+### Lite Playground 
+[Lite Playground](https://g-ubimus.github.io/litePlay.js/): um editor
 simples projetado para testar recursos experimentais com REPL, onde as funções
 do litePlay podem ser chamadas sem o prefixo. Ele é capaz de salvar código e
 gravar áudio. O upload de arquivos de áudio também é suportado.
 
-Veja [Editor e gravação](./editor.md) para a barra de ferramentas, snippets,
+Veja [Usando o playground](./playground.md) para a barra de ferramentas, snippets,
 upload de amostras e gravação em WAV/MIDI. Caso escolha esta opção, vá em frente
 e [toque()](./play.md).
 
