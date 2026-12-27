@@ -1,5 +1,5 @@
 # Generators
-An option available to make events more dynamic is to use special tokens to
+An option available to make events more dynamic is to use special words to
 define its parameters. In general, these generators define a particular scope
 from which random values will be drawn.
 
@@ -22,7 +22,7 @@ piano.play([highPitch, 1, 0, 1])
     The alias `hiPitch` is also available.
 
 ## Loudness
-Generators for loudness can be accessed from three tokens:
+Generators for loudness can be accessed from three words:
 
 ```javascript
 soft = amplitude between 0.1 and 0.5
@@ -35,7 +35,7 @@ loud = amplitude between 0.8 and 0.9
 
 ## Start time 
 Generators for scheduling the start time in the future can be accessed from
-three tokens:
+three words:
 
 ```javascript
 now = start between 0.01 and 0.5 beats
@@ -55,7 +55,7 @@ piano.play([Bb4, 0.5, later, 1])
     to convert between the two.
 
 ## Durations
-Durations can be randomized with these three tokens:
+Durations can be randomized with these three words:
 
 ```javascript
 shortDur = durations between 0.05 and 0.2 beats
