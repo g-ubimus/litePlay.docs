@@ -8,7 +8,7 @@ both). This tutorial is focused on such use cases.
 ## How to use it?
 There are several ways to use litePlay.js. We recommend you to try our web IDE first choose what you want to try first:
 
-* [litePlay.js web IDE](#liteplay-web-ide)
+* [Lite Playground](#liteplay-web-ide)
 
 * [Other online environments](#other-online-environments)
 
@@ -16,11 +16,10 @@ There are several ways to use litePlay.js. We recommend you to try our web IDE f
 
 ### litePlay web IDE 
 [g-ubimus.github.io/litePlay.js/](https://g-ubimus.github.io/litePlay.js/): a simple
-editor designed to experiment in REPL style, where you can easily write
-code with an autocomplete functionality and save it to your computer. You can
-record both audio and MIDI. And Upload audio files to use them within the
-system. There's also are a selection of snippets you can choose from to see 
-how things work. See [Web IDE](./ide.md) for a tutorial on it.
+playground where you can write code and and save it to your computer, along
+with audio and MIDI recordings of your creation. You can also upload your own
+audio files and try code snippets to see how things work. See [Lite
+Playground](./ide.md) for more info on it.
 
 If you're choosing this, go ahead and [play()](./play.md)!
 
